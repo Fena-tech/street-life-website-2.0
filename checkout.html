@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Street Life | Checkout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main class="page-shell container">
+      <section class="page-hero">
+        <p class="hero__eyebrow">Secure checkout</p>
+        <h2 class="page-title">Checkout</h2>
+        <p>Finalize your order with a fast, premium experience tailored for modern city style.</p>
+      </section>
+
+      <section class="checkout-shell">
+        <div class="checkout-grid">
+          <article class="checkout-card">
+            <h3>Delivery details</h3>
+            <form class="checkout-form" id="checkout-form">
+              <input type="text" name="name" placeholder="Full name" required />
+              <input type="email" name="email" placeholder="Email address" required />
+              <input type="text" name="address" placeholder="Street address" required />
+              <input type="text" name="city" placeholder="City" required />
+              <input type="text" name="zip" placeholder="ZIP code" required />
+              <button class="btn btn-accent" type="submit">Confirm Order</button>
+            </form>
+            <div id="checkout-status"></div>
+          </article>
+
+          <article class="checkout-card">
+            <h3>Order summary</h3>
+            <div class="cart-list" id="checkout-items"></div>
+            <div class="cart-summary">
+              <strong>Total</strong>
+              <span class="price" id="checkout-total">$0</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
